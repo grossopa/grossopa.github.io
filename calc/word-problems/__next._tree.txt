@@ -2,4 +2,4 @@
 :HL["/calc/_next/static/chunks/1yi7sqc9jpter.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"word-problems","h":96,"c":"$Q2"}]]
-0:{"b":"tU5PYj39P0HuRoChaE6W-","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"tLxDPjQSyEsozRmBVpyqg","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
